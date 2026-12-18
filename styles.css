@@ -156,6 +156,12 @@ h1, h2, h3, p { margin-top: 0; }
 .button-outline:hover span { color: var(--white); }
 
 /* Approach */
+/* Add comfortable inner gutters to the three full-colour content panels.
+   The palette and section backgrounds remain unchanged. */
+.approach,
+.blog,
+.contact { padding-inline: clamp(18px, 3.2vw, 44px); }
+
 .approach { background: var(--sage); }
 .approach .section-label { color: var(--forest); }
 .approach .section-label span { color: rgba(69,82,48,.55); }
