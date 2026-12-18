@@ -159,6 +159,7 @@ h1, h2, h3, p { margin-top: 0; }
 /* Add comfortable inner gutters to the three full-colour content panels.
    The palette and section backgrounds remain unchanged. */
 .approach,
+.skills,
 .blog,
 .contact { padding-inline: clamp(18px, 3.2vw, 44px); }
 
